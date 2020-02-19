@@ -1,0 +1,9 @@
+# VERSION 1.0.05 (February 18, 2020)
+### Features & Improvements
+* Games that were not matched correctly during scraping can now be fixed! Simply go to the game menu of the game you want to fix, select 'Fix game match,' and start typing in the name of the game. A list of matching games will populate below. Select the correct game, and on the next dialog select 'FIX MATCH'
+* Added Nintendo 3DS as a system and the Citra MMJ emulator. **NOTE: Citra MMJ doesn't support launching a ROM from a frontend. Selecting a game will launch the Citra app. Launching a ROM will be supported as soon as the Citra devs add this feature.
+* Added Final Burn Neo RetroArch core for Arcade!! Shout out to sunbichu! Hope it works ;)
+
+### Bug Fixes
+* Fixed Neo Geo and Neo Geo Pocket support issues.
+* Fixed an issue that some devices were experiencing which didn't allow the app to complete the initial data set-up (This was a pretty bad bug... Sorry to those affected!!)
