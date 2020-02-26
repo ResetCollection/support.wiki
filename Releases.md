@@ -1,3 +1,12 @@
+# VERSION 1.0.06 (February 25, 2020)
+### Features & Improvements
+* Added the 'Beetle Saturn' and 'Yaba Sanshiro' Sega Saturn cores for RetroArch
+
+### Bug Fixes
+* Fixed Dolphin MMJ not launching issue
+* Fixed bug that caused some multi-disc games to terminate game-adding process
+
+
 # VERSION 1.0.05 (February 18, 2020)
 ### Features & Improvements
 * Games that were not matched correctly during scraping can now be fixed! Simply go to the game menu of the game you want to fix, select 'Fix game match,' and start typing in the name of the game. A list of matching games will populate below. Select the correct game, and on the next dialog select 'FIX MATCH'
