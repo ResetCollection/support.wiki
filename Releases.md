@@ -1,3 +1,9 @@
+# VERSION 1.0.08 (March 23, 2020)
+### Features & Improvements
+* Added autoplay game video tutorial to the tutorial guides.
+* NOTE ON VIDEO PLAYBACK: You can add/change the video used for the video autoplay of a game by going to that game's menu and selecting 'Update YouTube video ID'. If you remove the video ID and save it while the field is blank, then no video will play for that game (this is a way to individually disable video playback for a game). You can universally disable video autoplay by going to Settings > Autoplay game videos. 
+
+
 # VERSION 1.0.07 (March 22, 2020)
 ### Features & Improvements
 * Added video autoplay! Some of the games that you've scraped already have a gameplay video URL saved, so when you select a game now, a video will autoplay after a few seconds. Use L2 or Left Trigger to rewind video and R2 or Right Trigger to skip forward. This function can be turned off by going to Settings > Autoplay game videos.
