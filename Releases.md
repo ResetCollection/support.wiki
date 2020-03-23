@@ -1,3 +1,15 @@
+# VERSION 1.0.07 (March 22, 2020)
+### Features & Improvements
+* Added video autoplay! Some of the games that you've scraped already have a gameplay video URL saved, so when you select a game now, a video will autoplay after a few seconds. Use L2 or Left Trigger to rewind video and R2 or Right Trigger to skip forward. This function can be turned off by going to Settings > Autoplay game videos.
+* Added back up data/restore data function! Back up data (to create or to set up RESET on another device). Restore data (to set up the database for RESET on this device from a backup file)
+* Added Sega Naomi as a system.
+* Added Mupen64Plus FZ Pro emulator
+* Added RetroArch PicoDrive core as an option for Sega CD games
+
+### Bug Fixes
+* Fixed some bugs that were causing occasional crashes on launch for some users.  
+
+
 # VERSION 1.0.06 (February 25, 2020)
 ### Features & Improvements
 * Added the 'Beetle Saturn' and 'Yaba Sanshiro' Sega Saturn cores for RetroArch
