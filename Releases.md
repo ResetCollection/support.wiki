@@ -1,3 +1,13 @@
+# VERSION 1.0.10 (April 2, 2020)
+### Features & Improvements
+* Added "Image download folder location" setting! This will allow you to select from some options for which folder to save downloaded images to. If you have an external storage connected, there will be an option to save to a RESET Collection app data folder on the external storage. You can find this setting under "Image Download Settings" in the Settings top menu or in the scraping settings window when you're adding a new system.
+* Added a couple of NEC PC Engine cores for TurboGrafx 16 and CD.
+* Added the Play Store version of SuperRetro16.
+
+### Bug Fixes
+* Fixed issue where RESET wasn't allowing Sega SG-1000 system to be added.
+
+
 # VERSION 1.0.08 (March 23, 2020)
 ### Features & Improvements
 * Added autoplay game video tutorial to the tutorial guides.
