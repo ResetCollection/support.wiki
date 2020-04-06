@@ -1,4 +1,4 @@
-## ReCo is on the Play Store!
+## Download from the Play Store!
 
 https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection
 
