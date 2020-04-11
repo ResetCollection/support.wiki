@@ -1,3 +1,7 @@
+# VERSION 1.0.11 (April 11, 2020)
+### Bug Fixes
+* Fixing a crash some users experienced when opening Settings on devices with external storage. Seems this issue can be caused when a previously connected shared storage is unavailable. However, I'm not able to fully recreate on my devices, so if any users are still experiencing this issue when opening Settings, please contact me! THANK YOU!
+
 # VERSION 1.0.10 (April 2, 2020)
 ### Features & Improvements
 * Added "Image download folder location" setting! This will allow you to select from some options for which folder to save downloaded images to. If you have an external storage connected, there will be an option to save to a RESET Collection app data folder on the external storage. You can find this setting under "Image Download Settings" in the Settings top menu or in the scraping settings window when you're adding a new system.
