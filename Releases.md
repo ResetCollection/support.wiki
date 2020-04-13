@@ -1,3 +1,8 @@
+# VERSION 1.0.12 (April 12, 2020)
+### Bug Fixes
+* Fixing issues and crashes caused when the device is not connected to the internet!
+* There is an issue with banners that I wasn't quite able to recreate, but since this was reported as only happening when there was no internet connection, I believe the latest update also fixes this issue. If not, please contact me. THANK YOU all for your patience with these issues that are found!
+
 # VERSION 1.0.11 (April 11, 2020)
 ### Bug Fixes
 * Fixing a crash some users experienced when opening Settings on devices with external storage. Seems this issue can be caused when a previously connected shared storage is unavailable. However, I'm not able to fully recreate on my devices, so if any users are still experiencing this issue when opening Settings, please contact me! THANK YOU!
