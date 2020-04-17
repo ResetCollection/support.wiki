@@ -1,3 +1,8 @@
+# VERSION 1.0.13 (April 16, 2020)
+### Bug Fixes
+* Fixing issue where RESET would not detect that the 64-bit version of RetroArch was installed on the device
+* Last played collection will now actually display games by last played (instead of sorted alphabetically)
+
 # VERSION 1.0.12 (April 12, 2020)
 ### Bug Fixes
 * Fixing issues and crashes caused when the device is not connected to the internet!
