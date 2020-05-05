@@ -1,3 +1,12 @@
+
+# VERSION 1.0.14 (May 5, 2020)
+### Features & Improvements
+* Added support for mounted network storage! From now on any network storage device mounted to the '/storage/' directory of your Android device will show in the same directory level as internal and external drives.
+* Added RetroArch cores: Commodore 64: VICE x64 fast; Commodore 64: VICE x64sc accurate; NES: Mesen; SNES: Mesen-S; SNES: BSNES HD; 3DO: Opera
+### Bug Fixes
+- Fixed an issue where RESET Collection will crash when launching an emulator that is no longer installed on device. Now a dialog will inform you when an emulator that isn't installed has been attempted to launch a ROM.
+
+
 # VERSION 1.0.13 (April 16, 2020)
 ### Bug Fixes
 * Fixing issue where RESET would not detect that the 64-bit version of RetroArch was installed on the device
