@@ -1,4 +1,10 @@
 
+# VERSION 1.0.15 (May 13, 2020)
+### Bug Fixes
+- Fixed issue where updates to system descriptions were not being displayed.
+- Fixed issue that caused some users' updates to selected art to not save (such as updated box art would not save after restarting app)
+
+
 # VERSION 1.0.14 (May 5, 2020)
 ### Features & Improvements
 * Added support for mounted network storage! From now on any network storage device mounted to the '/storage/' directory of your Android device will show in the same directory level as internal and external drives.
