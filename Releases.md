@@ -1,4 +1,11 @@
 
+# VERSION 1.0.16 (May 27, 2020)
+### Bug Fixes
+- Added Citra Emulator (The Play Store version!). **NOTE: The Citra Emulator doesn't support launching a ROM from a frontend. Selecting a game will launch the Citra app, but you will have to launch your game from the emulator. Launching a ROM from RESET will be supported as soon as the Citra devs add this feature.
+- Added DamonPS2 Emulators. **NOTE: The DamonoPS2 Emulators don't support launching a ROM from a frontend. Selecting a game will launch the DamonPS2 app, but you will have to launch your game from the emulator. Launching a ROM from RESET will be supported as soon as the DamonPS2 devs add this feature.
+- You can now easily see what emulator is set for your game by checking the top of that game's game menu.
+
+
 # VERSION 1.0.15 (May 13, 2020)
 ### Bug Fixes
 - Fixed issue where updates to system descriptions were not being displayed.
