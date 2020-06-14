@@ -1,4 +1,12 @@
 
+# VERSION 1.0.18 (June 14, 2020)
+### Features & Improvements
+- Added Android native games as a system! Go to 'Add a New System' and choose 'Android' to get started! Please note that RESET is using the Play Store as the scraping source, so if the game does not exist on the Play Store, then images and game data will not be scraped.
+- RESET can now detect when you turn the device, thus letting you flip the landscape orientation. Sorry, no portrait mode yet, but that will come soon(ish).
+### Bug Fixes
+- Improved a database call during scraping that may solve issue with very long scrape times some users are experiencing.
+- Fixed issue on some devices where RESET would crash on exiting app using the Back button
+
 # VERSION 1.0.16 (May 27, 2020)
 ### Features & Improvements
 - Added Citra Emulator (The Play Store version!). **NOTE: The Citra Emulator doesn't support launching a ROM from a frontend. Selecting a game will launch the Citra app, but you will have to launch your game from the emulator. Launching a ROM from RESET will be supported as soon as the Citra devs add this feature.
