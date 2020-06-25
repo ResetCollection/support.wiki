@@ -1,4 +1,13 @@
 
+# VERSION 1.0.19 (June 25, 2020)
+### Features & Improvements
+- Added portrait orientation support!
+- Updating the emulator of a game will keep you in place and not take you back to the system item at the beginning of the games list
+- 'neogeo.zip' BIOS files will now be ignored when adding ROMs
+### Bug Fixes
+- Fixed issue where video will auto play in system's backdrop when going from a game with a YouTube video to the system
+- Fixed some crashes when going to the menu of empty 'Last played' and 'Favorites' collections
+
 # VERSION 1.0.18 (June 14, 2020)
 ### Features & Improvements
 - Added Android native games as a system! Go to 'Add a New System' and choose 'Android' to get started! Please note that RESET is using the Play Store as the scraping source, so if the game does not exist on the Play Store, then images and game data will not be scraped.
