@@ -1,4 +1,15 @@
 
+# VERSION 1.0.19 (August 25, 2020)
+### Features & Improvements
+- Added ability to lock orientation!
+- New systems: Pokémon Mini, Neo Geo CD, Atomiswave
+- New emulators: PCE.emu for TurboGrafx CD, Pizza Boy (Free versions), ClassicBoy
+- Update to logo, splash screen, and main backdrop!
+- You can now remove games from your play history!
+### Bug Fixes
+- Fixed issue where correct emulator was not showing when setting a new emulator for all games in a system.
+- Updating the emulator for a single game will not kick the user back to the beginning of the games list.
+
 # VERSION 1.0.19 (June 25, 2020)
 ### Features & Improvements
 - Added portrait orientation support!
