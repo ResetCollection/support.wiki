@@ -1,5 +1,5 @@
 
-# VERSION 1.0.19 (August 25, 2020)
+# VERSION 1.1.00 (August 25, 2020)
 ### Features & Improvements
 - Added ability to lock orientation!
 - New systems: Pokémon Mini, Neo Geo CD, Atomiswave
