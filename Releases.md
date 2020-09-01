@@ -1,3 +1,7 @@
+# VERSION 1.1.01 (August 31, 2020)
+### Bug Fixes
+
+- Retroid Pocket devices should now display the external SD card as an available directory for downloading images. To change image download directory, go to 'Settings > Image download folder location.' If you don't know what a Retroid Pocket is, do yourself a favor and look up 'Retroid Pocket 2' or go to http://www.goretroid.com and check out the Retroid Pocket 2, a TOTALLY RADICAL handheld RETRO device!
 
 # VERSION 1.1.00 (August 25, 2020)
 ### Features & Improvements
