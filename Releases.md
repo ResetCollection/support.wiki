@@ -2,7 +2,7 @@
 ### Features & Improvements
 - Updated scraping and image download logic. Users with very large ROM sets should no longer see a very long wait and load time when adding new ROMs.
 - Made improvements to image download compression. Added 'Low resolution' as an option that is perfect for devices with small screens.
-- Added a 'Retry downloading images that failed to save' option in Settings menu to allow you to download any images that were interrupted during the download image process.
+- Added a 'Continue downloading images that failed to save' option in Settings menu to allow you to download any images that were interrupted during the download image process.
 - Adding the .nomedia file to 'Pictures/reset_collection/' folder so that images do not show up in Samsung's image Gallery.
 ### Bug Fixes
 - Game & Watch games can now be scraped.
