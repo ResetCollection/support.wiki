@@ -1,3 +1,15 @@
+# VERSION 1.1.02 (November 5, 2020)
+### Features & Improvements
+- Updated scraping and image download logic. Users with very large ROM sets should no longer see a very long wait and load time when adding new ROMs.
+- Made improvements to image download compression. Added 'Low resolution' as an option that is perfect for devices with small screens.
+- Added a 'Retry downloading images that failed to save' option in Settings menu to allow you to download any images that were interrupted during the download image process.
+- Adding the .nomedia file to 'Pictures/reset_collection/' folder so that images do not show up in Samsung's image Gallery.
+### Bug Fixes
+- Game & Watch games can now be scraped.
+- Fixed issue where games would not be added when choosing the option to not scrape game data and images.
+- Fixed issue that caused duplicate or out of order collections.
+
+
 # VERSION 1.1.01 (August 31, 2020)
 ### Bug Fixes
 
