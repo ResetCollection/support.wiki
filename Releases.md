@@ -1,4 +1,4 @@
-# VERSION 1.1.02 (November 5, 2020)
+# VERSION 1.1.02 (November 6, 2020)
 ### Features & Improvements
 - Updated scraping and image download logic. Users with very large ROM sets should no longer see a very long wait and load time when adding new ROMs.
 - Made improvements to image download compression. Added 'Low resolution' as an option that is perfect for devices with small screens.
