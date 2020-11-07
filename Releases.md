@@ -1,3 +1,8 @@
+# VERSION 1.1.03 (November 7, 2020)
+### Bug Fixes
+- This new version (1.1.03) fixes a pretty major bug found in 1.1.02 that caused many games to be hidden!
+- Also fixed issue where custom images couldn't be saved to a system's image library.
+
 # VERSION 1.1.02 (November 6, 2020)
 ### Features & Improvements
 - Updated scraping and image download logic. Users with very large ROM sets should no longer see a very long wait and load time when adding new ROMs.
