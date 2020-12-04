@@ -1,3 +1,9 @@
+# VERSION 1.1.04 (December 4, 2020)
+### Features & Improvements
+- Added ability to play local video files, or "Video Snaps"! Please check the guide for instruction son how to do this by going to Settings > Show video file (video snap) guide.
+- Added the DuckStation emulator and RetroArch core. Please note that currently using the DuckStation emulator for your ROM will only launch the DuckStation app and will not begin the game. You will have to navigate to the game from within the DuckStation app. Launching a ROM from RESET will be supported as soon as the DuckStation devs add this feature.
+- Added the Mupen64Plus AE V3 Alpha (paulscode.com version) emulator.
+
 # VERSION 1.1.03 (November 7, 2020)
 ### Bug Fixes
 - This new version (1.1.03) fixes a pretty major bug found in 1.1.02 that caused many games to be hidden!
