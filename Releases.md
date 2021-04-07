@@ -1,3 +1,18 @@
+# VERSION 1.1.06 (April 7, 2021)
+### New Emulators and Cores
+- Flycast for Sega Dreamcast, Naomi, and Atomiswave
+- FPse64 for Sony Playstation
+- Dolphin MMJR for Nintendo GameCube and Wii
+- Yaba Sanshiro Pro 2 for Sega Saturn
+- RetroArch: mGBA core for Nintendo Game Boy Color and Game Boy
+- RetroArch: Snes9x 2005 Plus core for SNES
+- RetroArch: Dolphin core for Nintendo GameCube and Wii
+- RetroArch: Gearsystem core for Sega Master System, Game Gear, and SG-1000
+- RetroArch: Race core for Neo Geo Pocket and Pocket Color
+- RetroArch: Beetle Cygne core for WonderSwan and WonderSwan Color
+### Bug Fixes
+- Fix issue that did not allow users to fix broken ROM filepaths (such as when a ROM directory is renamed or moved).
+
 # VERSION 1.1.04 (December 4, 2020)
 ### Features & Improvements
 - Added ability to play local video files, or "Video Snaps"! Please check the guide for instruction son how to do this by going to Settings > Show video file (video snap) guide.
