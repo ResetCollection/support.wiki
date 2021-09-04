@@ -1,3 +1,20 @@
+# VERSION 1.1.10 (September 4, 2021)
+### Features & Improvements
+- Added Play Random Game feature
+- Made improvements to image load times
+- Improved experience when deleting a game
+
+### New Emulators and Cores
+- Added Dolphin MMJR2
+- Added support for Retroid Pocket 2 gpSP RetroArch core, and added Hatari and melonDS cores
+
+# VERSION 1.1.08 (August 12, 2021)
+### Features & Improvements
+- Added a System Select screen. To bring up the system select screen, just hit the back button on your game controller, tap the back button on the device touchscreen, or do a multi-touch tap with two fingers.
+
+### New Emulators and Cores
+- Added more MAME RetroArch cores
+
 # VERSION 1.1.06 (April 7, 2021)
 ### New Emulators and Cores
 - Flycast for Sega Dreamcast, Naomi, and Atomiswave
