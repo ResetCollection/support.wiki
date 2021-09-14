@@ -1,3 +1,10 @@
+# VERSION 1.1.11 (September 14, 2021)
+### Features & Improvements
+- Added search games feature! Just look for the big search icon in the top menu!
+
+### Bug Fixes
+- Fixed issue where Retroid Pocket 2 gpSP core wouldn\'t display for Retroid Pocket 2 devices running LineageOS.
+
 # VERSION 1.1.10 (September 4, 2021)
 ### Features & Improvements
 - Added Play Random Game feature
