@@ -1,3 +1,16 @@
+# VERSION 1.1.12 (September 29, 2021)
+### What's New?
+In this release you now have the ability to switch the box art for all of the games in any of your collections to 2D or to 3D all at once!
+
+To do this, go to the system menu by long pressing on the system box art, and then choose 'Set all game box art to 2D' or 'Set all game box art to 3D.' You will next have the option to select a preferred region for  your box art. RESET will set any box art that matches this region if it is available.
+
+Note that this will only work with box art that was downloaded using the scraper in RESET.
+### Features & Improvements
+- Added 'Set all game box art to 2D' and 'Set all game box art to 3D' options!
+
+### Bug Fixes
+- Fixed issue that caused top menu option items to not be focusable when left and right option items are out of screen bounds.
+
 # VERSION 1.1.11 (September 14, 2021)
 ### Features & Improvements
 - Added search games feature! Just look for the big search icon in the top menu!
