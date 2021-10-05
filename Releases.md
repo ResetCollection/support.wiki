@@ -1,3 +1,14 @@
+# VERSION 1.1.13 (October 4, 2021)
+### What's New?
+!!! This is an emergency fix for some users out there that were unable to download any of the scraped images to their devices !!!
+
+There are some other issues I will be addressing in a future update, but I needed to get this update out as it was completely ruining the scraping experience of a number of the users out there!
+
+As always, if you need to discuss any issues (or just chat with me and the RESET community!), please join the RESET Collection Discord! You can find a link to it at
+### Bug Fixes
+- Fixed an issue where users were not able to download any of the scraped system and game images.
+
+
 # VERSION 1.1.12 (September 29, 2021)
 ### What's New?
 In this release you now have the ability to switch the box art for all of the games in any of your collections to 2D or to 3D all at once!
