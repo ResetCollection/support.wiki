@@ -4,7 +4,7 @@
 
 There are some other issues I will be addressing in a future update, but I needed to get this update out as it was completely ruining the scraping experience of a number of the users out there!
 
-As always, if you need to discuss any issues (or just chat with me and the RESET community!), please join the RESET Collection Discord! You can find a link to it at
+As always, if you need to discuss any issues (or just chat with me and the RESET community!), please join the RESET Collection Discord! You can find a link to it at [http://resetcollection.com](http://resetcollection.com)
 ### Bug Fixes
 - Fixed an issue where users were not able to download any of the scraped system and game images.
 
