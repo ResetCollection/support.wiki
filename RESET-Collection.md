@@ -8,12 +8,12 @@ Check out the RESET Collection tutorial video! Just click on the video thumbnail
 
 [![RESET Collection YouTube video](https://img.youtube.com/vi/mIgttRQLNkk/0.jpg)](https://www.youtube.com/watch?v=mIgttRQLNkk)
 
-## Need help? Have a suggestion? Something not working?
+# Need help? Have a suggestion? Something not working?
 
-### Join the RESET Collection Discord!
+## Join the RESET Collection Discord!
 
 Click [HERE](https://discord.gg/Jb65F3u) to join the RESET Discord!
 
-### Or send an email to:
+## Or send an email to:
 
 ![](https://github.com/ResetCollection/support/blob/master/Screen%20Shot%202021-10-19%20at%2012.33.42%20PM.png?raw=true)
