@@ -16,4 +16,4 @@ Click [HERE](https://discord.gg/Jb65F3u) to join the RESET Discord!
 
 ### Or send an email to:
 
-
+![](https://github.com/ResetCollection/support/blob/master/Screen%20Shot%202021-10-19%20at%2012.33.42%20PM.png?raw=true)
