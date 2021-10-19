@@ -9,8 +9,8 @@ For more information on how to do this, you can find a guide in the RESET instru
 You can also get to the guide on the first dialog screen when you start the set artwork for all games process. Just go to the system menu for any system by long pressing/tapping on the box art of a system and then choosing 'Set artwork/video snap for all games'. You'll then see an option to 'SHOW INSTRUCTIONS'.
 
 As always, if you need to discuss any issues (or just chat with me and the RESET community!), please join the RESET Collection Discord! You can find a link to it at [http://resetcollection.com](http://resetcollection.com)
-### Bug Fixes
-- Fixed an issue where users were not able to download any of the scraped system and game images.
+### Features & Improvements
+- Added the ability to set artwork and video snaps for all games in a system through a bulk set feature!
 
 
 # VERSION 1.1.13 (October 4, 2021)
