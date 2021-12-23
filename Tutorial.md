@@ -1,5 +1,6 @@
 # How to grant folder access permission from within an emulator
 
+Guide coming soon...
 
 # RESET Collection Tutorial Video
 
