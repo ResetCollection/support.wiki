@@ -1,3 +1,6 @@
+# How to grant folder access permission from within an emulator
+
+
 # RESET Collection Tutorial Video
 
 Check out the RESET Collection tutorial video! Just click on the video thumbnail below.
