@@ -1,8 +1,8 @@
 # How to grant folder access permission from within an emulator
 
-Beginning with Android version 11, some emulators will require you to grant folder and file access permission. This has to be done from within the emulator.
+Beginning with Android version 11, some emulators will require you to grant folder and file access permissions. This has to be done from within the emulator.
 
-When you attempt to launch a game from RESET Collection whose emulator falls into one of these emulators requiring this folder access permission, you will be shown the following dialog:
+When you attempt to launch a game from RESET Collection using one of these emulators requiring this folder access permission, you will be shown the following dialog:
 
 
 <img src="https://i.imgur.com/mglXVGd.png" width="400"><br/>
