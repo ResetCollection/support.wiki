@@ -21,7 +21,7 @@ When you attempt to launch a game from RESET Collection using one of these emula
 * Navigate to the folder matching the folder path you noted from the dialog in RESET Collection.
 
 * Click on "USE THIS FOLDER"
-* A new permission popup with display. Select "ALLOW".
+* A new permission popup will display. Select "ALLOW".
 * Now you should see your ROMs imported into your M64Plus/PPSSPP/AetherSX2 emulator.
 * Go back to RESET and launch the game.
 * Press "YES" in the dialog and confirm that the game launches as expected.
