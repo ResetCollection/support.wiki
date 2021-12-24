@@ -1,4 +1,4 @@
-# How to grant folder access permission from within an emulator
+
 
 Beginning with Android version 11, some emulators will require you to grant folder and file access permissions. This has to be done from within the emulator.
 
