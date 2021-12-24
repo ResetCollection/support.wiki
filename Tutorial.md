@@ -14,7 +14,7 @@ When you attempt to launch a game from RESET Collection using one of these emula
 
 * Make note of your ROM folder path (circled in red above). NOTE: Your ROM path will be different then what is shown above.
 * Next, click on "OPEN EMULATOR".
-* Open the folder manager/picker from within the emulator. Each emulator will have a different way to open the folder manager, but once done, they will all look like what you see below:
+* Open the folder manager/picker from within the emulator. Each emulator will have a different way to open the folder manager, but once done, the next screen displayed will look like what you see below:
 <br/><br/>
 <img src="https://i.imgur.com/cH98Jzn.png" width="700">
 
