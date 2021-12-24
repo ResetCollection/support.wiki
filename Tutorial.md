@@ -2,6 +2,10 @@
 
 Guide coming soon...
 
+# How to get newer versions of redream working with RESET Collection
+
+Guide coming soon...
+
 # RESET Collection Tutorial Video
 
 Check out the RESET Collection tutorial video! Just click on the video thumbnail below.
