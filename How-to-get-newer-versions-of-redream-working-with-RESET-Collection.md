@@ -1,4 +1,4 @@
-If you have the latest versions of redream and you're device is running Android 10 or higher, then you may have noticed that launching games from RESET Collection (and other frontends) to redream no longer works. Bummer dude!
+If you have the latest versions of redream and you're device is running Android 10 or higher, then you may have noticed that launching games from RESET Collection (and other frontends) to redream no longer works. ¡Ay, caramba!
 
 <br/>But there's hope for you! Just follow the steps below. It's a bit complicated, but I'll do my best to make an easy to follow guide!
 
