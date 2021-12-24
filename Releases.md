@@ -1,3 +1,24 @@
+# VERSION 1.1.16 (December 24, 2021)
+### What's New?
+This is the Android 12 update!
+
+What this means is that RESET Collection will now work with emulators that target Android 12 and conform to the new 'Scoped Storage' requirements that were introduced with Android 11. These apps are M64Plus FZ, PPSSPP, and AetherSX2.
+
+Yes... I said AetherSX2 (!!!) AetherSX2 is now available in RESET Collection! Great PS2 emulation on Android?!? What a time to be alive!
+
+There are some extra steps that are required in order to get launching ROMs to these emulators working properly. But RESET will do its best to help you complete this! When you first attempt to launch a game with one of these emulators, a dialog will display that will give you some helpful info and provide a link to a guide I created.
+
+You can always find these guides on the wiki: https://github.com/ResetCollection/support/wiki
+
+Some of you have also reported that the Dreamcast emulator redream no longer launches correctly from RESET. I've also added an info dialog and guide for getting redream to work with RESET Collection. Check it out!
+
+### Features & Improvements
+- Added the "MAME - Current" RetroArch core
+- Added AetherSX2 PS2 emulator support
+- Target Android version 12
+- Added support for emulators using scoped storage (M64Plus, PPSSPP, AetherSX2)
+- Added dialog helpers/support with links to guides to help users with newer versions of apps such as redream, M64Plus, PPSSPP, and AetherSX2
+
 # VERSION 1.1.14 (October 18, 2021)
 ### What's New?
 This update adds the ability to easily set the artwork images (box art, logo, backdrop) and video snaps for all games in a system through a bulk set feature!
