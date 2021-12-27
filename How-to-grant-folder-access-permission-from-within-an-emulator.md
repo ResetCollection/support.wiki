@@ -1,6 +1,6 @@
 ***
 ***
-## NOTE: This will not be available until version 1.1.16 of RESET Collection is released (sometime January 2022)
+## NOTE: This will not be available until version 1.1.15 of RESET Collection is released (sometime January 2022)
 ***
 ***
 
