@@ -2,6 +2,46 @@
 
 # VERSION 1.1.14 (October 18, 2021)
 ### What's New?
+Hello! Javier here, developer of RESET Collection!
+
+This is the Android 12 update!
+
+What this means is that RESET Collection will now work with emulators that target Android 11 and above. RESET Collection will also conform to the new 'Scoped Storage' requirements that were introduced with Android 11. This is required in order to be able to continue to release updated versions of RESET Collection to the Google Play Store.
+
+"There are some extra steps that are now necessary in order to set up launching ROMs to these emulators. But RESET will do its best to help you complete this! When you first attempt to launch a game with one of these emulators, a dialog will display that will give you some helpful info and provide a link to a guide I created."
+
+You can always find these guides on the wiki:\nhttps://github.com/ResetCollection/support/wiki
+
+Some of you have also reported that the Dreamcast emulator redream no longer launches correctly from RESET. I've also added an info dialog and guide for getting redream to work with RESET Collection. Check it out!
+
+Oh... and one more thing...
+
+From the bottom of my middle-aged, sentimental, nostalgia-ridden heart, I would like to thank you very much for being a RESET Collection user, and also for being so patient as I worked on this update!
+
+And I would also like to wish you all a belated Happy New Year and Chinese New Year! May you, your family, and your loved ones have much joy, prosperity, and health as we say goodbye to 2021 and LET'S GOOOO to 2022!!
+
+Now let's play some retro games!
+
+VIDEO GAMES IS LIFE!
+
+As always, if you need to discuss any issues (or just chat with me and the RESET community!), please join the RESET Collection Discord! You can find a link to it at [http://resetcollection.com](http://resetcollection.com)
+
+### Features & Improvements
+- Added AetherSX2 PS2 emulator support
+- Target Android version 12
+- Added support for emulators using scoped storage (M64Plus, PPSSPP, AetherSX2, Dolphin, Snes9x EX+, all of the *.emu emulators)
+- Added dialog helpers/support with links to guides to help users with newer versions of apps such as redream, M64Plus, PPSSPP, and AetherSX2
+- Added many cores! Including MAME - Current' RetroArch core and many more!
+
+### Bug Fixes
+- Fixed issue some were experiencing where emulators were not being set for all games in a system
+- Fixed issue where there could be a crash when displaying a folder with thousands of files
+- Fixed some bugs and crashes experienced when downloading images
+- Fixed issue with launching Classicboy Lite
+
+
+# VERSION 1.1.14 (October 18, 2021)
+### What's New?
 This update adds the ability to easily set the artwork images (box art, logo, backdrop) and video snaps for all games in a system through a bulk set feature!
 
 For more information on how to do this, you can find a guide in the RESET instructions manual! To get to the instructions manual, just go to the top menu Settings > Read RESET instructions manual.
