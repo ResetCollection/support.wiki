@@ -1,10 +1,3 @@
-***
-***
-## NOTE: This will not be available until version 1.1.15 of RESET Collection is released (sometime January 2022)
-***
-***
-
-
 Beginning with Android version 11, some emulators will require you to grant folder and file access permissions. This has to be done from within the emulator.
 
 When you attempt to launch a game from RESET Collection using one of these emulators requiring this folder access permission, you will be shown the following dialog:
