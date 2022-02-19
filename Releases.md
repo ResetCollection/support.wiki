@@ -1,6 +1,6 @@
 
 
-# VERSION 1.1.14 (October 18, 2021)
+# VERSION 1.1.18 (February 18, 2022)
 ### What's New?
 Hello! Javier here, developer of RESET Collection!
 
