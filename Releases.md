@@ -1,3 +1,11 @@
+# VERSION 1.1.19 (March 1, 2022)
+### What's New?
+This is a small update to fix a couple of bugs.
+
+VIDEO GAMES IS LIFE!
+### Bug Fixes
+- Fixed issue where ROM extensions were being ignored when adding ROM files, which was causing all files in a ROM folder to be added as a game
+- Add RetroArch app detection instead of config file detection to fix issue found in Z Fold3
 
 
 # VERSION 1.1.18 (February 18, 2022)
