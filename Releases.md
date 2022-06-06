@@ -1,3 +1,22 @@
+# VERSION 1.1.20 (June 6, 2022)
+### What's New?
+This update brings some fixes and new emulators!
+
+And remember...
+
+VIDEO GAMES IS LIFE!
+
+### Features and Improvements
+- Added ROM launching support for Citra MMJ! You can now launch a game to Citra MMJ from RESET instead of only opening the app.
+- Added Dolphin for Handheld emulator for Retroid Pocket 2+ users.
+- Added the RetroArch core PUAE 2021.
+
+### Bug Fixes
+
+- Fixed NAS support on Android 11 and above Android TV devices. (I only tested this on the Shield TV running Shield Experience 9. Please contact me if there are any issues with NAS access)
+- MasterGear should now work on Android 11+ devices.
+- VGBAnext should now work on Android 11+ devices.
+
 # VERSION 1.1.19 (March 1, 2022)
 ### What's New?
 This is a small update to fix a couple of bugs.
