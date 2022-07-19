@@ -1,3 +1,31 @@
+
+# VERSION 1.1.21 (July 19, 2022)
+### What's New?
+
+I am excited to finally get this release out!
+
+RESET Collection can now be set as your device's home launcher! NICE!
+
+You can also now see all of your games for a system in a grid view. Just click on the system's box art when you are in the view games mode, and you will then be taken to a screen displaying all of the games of that system in a grid view. HOT!
+
+What's more, when you are viewing your games in the grid view, you can now long press on a game to bring up the game menu! SO CONVENIENT!
+
+You'll also notice that the menu items such as search, settings, and add new system have been moved! They will now display after you hit back while on the 'view all systems' screen. And now on the games screen, you will notice that scrolling down or up will wrap you back to the beginning or end of your system/games list. CH-CH-CHANGES!
+
+And one last thing: You can now save your preferred orientation! The options are landscape, portrait, reverse landscape, and reverse portrait. Find this option under 'Settings'.
+
+Thank you all for continuing to support RESET Collection!
+
+And remember...
+
+VIDEO GAMES IS LIFE!
+
+- Added support to set RESET Collection as your device's home launcher
+- Added 'view all games in a system' screen
+- Added ability to bring up the game menu from the search games and view all games in a system screens
+- Moved menu items. Now accessed by hitting back button on 'view all systems' screen
+- Add ability to save your preferred screen orientation
+
 # VERSION 1.1.20 (June 6, 2022)
 ### What's New?
 This update brings some fixes and new emulators!
