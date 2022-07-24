@@ -23,14 +23,8 @@ This summary provides key points from our privacy notice.
 
 **How do we keep your information safe?** We use Google Android Play Services libraries to collect and process limited device information in order to track bugs and crashes. See [Google's Privacy Policy](https://policies.google.com/privacy) for more information.
 
-What are your rights? Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Click here to learn more.
 
-How do you exercise your rights? The easiest way to exercise your rights is by filling out our data subject request form available [here](https://app.termly.io/notify/35ce1771-8d4b-4472-961e-2223b6f16bb2), or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
-
-Want to learn more about what Retro Lounge Lab does with any information we collect? Click here to review the notice in full.
-
-
-TABLE OF CONTENTS
+## TABLE OF CONTENTS
 
 1. WHAT INFORMATION DO WE COLLECT?
 2. HOW DO WE PROCESS YOUR INFORMATION?
@@ -45,7 +39,7 @@ TABLE OF CONTENTS
 11. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
 12. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
 
-1. WHAT INFORMATION DO WE COLLECT?
+# 1. WHAT INFORMATION DO WE COLLECT?
 
 Personal information you disclose to us
 
