@@ -41,20 +41,21 @@ This summary provides key points from our privacy notice.
 
 # 1. WHAT INFORMATION DO WE COLLECT?
 
-Personal information you disclose to us
+### Personal information you disclose to us
 
-In Short: We collect personal information that you provide to us.
+**In Short:** We collect device information provided through the Google Play Services libraries.
 
-We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the Services, or otherwise when you contact us.
+**Personal Information Provided:** The personal information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. The personal information we collect may include the following:
+* device model
+* device android version
 
-Personal Information Provided by You. The personal information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. The personal information we collect may include the following:
-device model
-device android version
-Sensitive Information. We do not process sensitive information.
+**Sensitive Information.** We do not process sensitive information.
 
-Application Data. If you use our application(s), we also may collect the following information if you choose to provide us with access or permission:
-Mobile Device Data. We automatically collect device information (such as your mobile device ID, model, and manufacturer), operating system, version information and system configuration information, device and application identification numbers, browser type and version, hardware model Internet service provider and/or mobile carrier, and Internet Protocol (IP) address (or proxy server). If you are using our application(s), we may also collect information about the phone network associated with your mobile device, your mobile device’s operating system or platform, the type of mobile device you use, your mobile device’s unique device ID, and information about the features of our application(s) you accessed.
-This information is primarily needed to maintain the security and operation of our application(s), for troubleshooting, and for our internal analytics and reporting purposes.
+**Application Data.** If you use our application(s), we also may collect the following information:
+
+* **Mobile Device Data.** We automatically collect device information (such as your device model, and manufacturer), operating system, version information and system configuration information.
+
+This information is primarily needed for troubleshooting, and for our internal analytics and reporting purposes.
 
 All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
 
