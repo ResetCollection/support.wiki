@@ -44,9 +44,9 @@ This information is primarily needed for troubleshooting, and for our internal a
 
 ## Information automatically collected
 
-**In Short:** Some information — such as your Internet Protocol (IP) address and/or browser and device characteristics — is collected automatically when you visit our Services.
+**In Short:** Some information — such as your device characteristics — can be collected automatically when you visit our Services.
 
-We collect certain information when use our Services and we require log data in the case of an error (such as a crash). This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your operating system, device model, date and time of the error while using our Services, and other technical information. This information is primarily needed to maintain the operation of our Services, and for our internal analytics and reporting purposes.
+We collect certain information when you use our Services and we require log data in the case of an error (such as a crash). This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your operating system, device model, date and time of the error while using our Services, and other technical information. This information is primarily needed to maintain the operation of our Services, and for our internal analytics and reporting purposes.
 
 The information we collect includes:
 
