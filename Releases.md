@@ -1,4 +1,27 @@
 
+# VERSION 1.1.26 (March 26, 2023)
+### What's New?
+
+Thank you for all of the feedback and love you have sent my way for the addition of boot videos and background music!
+
+I'm also very impressed by the custom artwork so many of you are creating and sharing with the community!
+
+This release allows you to now use .gif files for your artwork, background music playlist support, updates to support the latest versions of DraStic, Dolphin, and the Robert Broglia .emu emulators including Snes9x, and some bug fixes.
+
+Enjoy! And remember...
+
+VIDEO GAMES IS LIFE!
+
+### Features and Improvements
+- You can now use .gif files for game artwork!
+- You can play the .mp3 files you added as a playlist!
+- Updates to support the latest versions of DraStic, Dolphin, and the Robert Broglia .emu emulators including Snes9x
+
+### Bug Fixes
+
+- Fixed a bug that caused system video snap to play over boot video.
+
+
 # VERSION 1.1.21 (July 19, 2022)
 ### What's New?
 
