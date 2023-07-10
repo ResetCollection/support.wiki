@@ -1,4 +1,48 @@
 
+# VERSION 1.1.27 (July 10, 2023)
+### What's New?
+
+I'm very excited to announce that RESET Collection is the first emulation frontend to use an AI image generator natively to create and download AI-generated images!
+
+Using an AI image generator from within RESET Collection is early-stage and experimental. You will be accessing the Microsoft AI Image Generator through a Web View within the RESET Collection app. You will then need to log into your Microsoft account, after which you will be able to create and download AI generated images.
+
+Because this is early-stage, there might be some quirks and bugs to fix. If you are stuck on a blank white web page when signing into your Microsoft account, please restart RESET Collection and try again. You may also see a RESET Collection dialog asking you to restart the app giving you an easy way to try again. Once you have signed into your account, I have found that you no longer run into issues loading web pages.
+
+I look forward to seeing what AI images you create and set up in your collections! Please share your images, tips on writing prompts, and your favorite prompts on the RESET Collection Discord. You can find a link to it here:
+
+https://github.com/ResetCollection/support/wiki/RESET-Collection
+
+But that's not all!
+
+You can now also search for and download images for your systems and games using Yahoo Image Search.
+
+To do all of this, go to your system or game's menu and select: 'New image search and download'
+
+Make sure to long press or long touch on 'AI by Microsoft' in order to log in and create AI generated images. And also long press or long touch on 'Yahoo Images' in order to enter a custom search query!
+
+I designed this 'New image search and download' feature to be an intuitive and painless process! I hope it helps you easily find new images all from within your frontend instead of having to download externally on a PC and import them into your device. Please share your feedback on what improvements you would like to see!
+
+And in addition to all of this, you are also going to notice that system artwork now scrape with different images. You can browse these new images by going to your system menu > New image search and download > Scraper.
+
+And lastly, you will now see that images load with a slight yet delightful animation! If you don't want the animation, you can disable this within the settings menu.
+
+Enjoy! And remember...
+
+VIDEO GAMES IS LIFE!
+
+### Features and Improvements
+- Create and download AI generated images from within RESET Collection!
+- Browse for new images using the Yahoo Image Search Engine and download them straight into your collection!
+- System artwork now downloads from a new source. You can see new images by going to the System menu > New image search and download > Scraper
+- Updates to support the latest versions of: My Boy!, My OldBoy!, Duckstation, and ePSXe
+- You can now set banner artwork for all games.
+
+### Bug Fixes
+
+- Fixed a bug where YouTube videos would not play when a banner is displaying.
+- Some other bug fixes.
+
+
 # VERSION 1.1.26 (March 26, 2023)
 ### What's New?
 
