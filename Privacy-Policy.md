@@ -66,7 +66,7 @@ When logging into your Microsoft account in order to use the Microsoft AI Image 
 
 Upon logging into your Microsoft Account, the WebView browser library can save cookies for the purposes of logging in the user again during future sessions.
 
-We stress again, the RESET Collection native app outside of the Google WebView library will not read or retain any of your account information, and the RESET Collection app will not access or share the cookies created.
+We stress again, the RESET Collection native app outside of the Google WebView library will not read or retain any of your account information, and the RESET Collection app outside of the Google WebView library will not access or share the cookies created.
 
 # 5. DO WE MAKE UPDATES TO THIS NOTICE?
 
