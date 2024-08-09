@@ -1,3 +1,22 @@
+# VERSION 1.1.30 (August 9, 2024)
+### What's New?
+
+I wanted to put out a relatively small update now in order to start up a good habit and routine of working on RESET and putting out new updates regularly.
+
+This update is adding the .emu emulators that are missing, especially the much requested Saturn.emu!
+
+On a personal note, I have been able to get past a period of my life where I was taking care of a lot of personal health issues. I\'m living a healthier life, developed healthy habits, and I have more time and energy to devote time every week to working on RESET Collection development!
+
+I hope all of you are enjoying your summer and getting in a lot of retro gaming! My current plan is to play a game that I haven\'t played since it was released when I was a teenager. I will be diving into Chrono Trigger in order to follow along with my favorite video gaming podcast Get Played! They are playing it as part of their \'We Play You Play\' where they pick a game and play it to discuss on an episode at the end of the month. If you have never heard of the Get Played! podcast, you should check it out and treat yourself to a fantastic video gaming podcast!
+
+Take care, friends!
+
+And remember...
+
+VIDEO GAMES IS LIFE!
+
+### Features and Improvements
+- Add the Saturn.emu, Swan.emu, and Lynx.emu emulators.
 
 # VERSION 1.1.27 (July 10, 2023)
 ### What's New?
