@@ -1,3 +1,115 @@
+# VERSION 2.0 (RELEASE DATE)
+### What's New?
+
+Hey there! Javier here, developer of RESET Collection! And here are the latest updates:
+
+RESET Collection 2.0 is here! And it's the biggest update since the app launched! A whole new look with themes, skins and layouts, a brand new Settings screen, the RESET Genie to walk you through your first setup, navigation sounds and haptics, a screensaver, dual screen support for the AYN Thor, background music for every system, six new systems, and a whole lot more! And under the hood, a ton of fixes to keep things running smooth. Thank you for sticking with me on this one!
+
+Watch the RESET Collection 2.0 tour: [YouTube link](https://youtu.be/ue11fpC9WXU)
+
+Take care, friends!
+
+And remember...
+
+VIDEO GAMES IS LIFE!
+
+### Features and Improvements
+
+#### Themes and Appearance
+- Two new Games Library layouts, Showcase and Shelf, right alongside Classic.
+- Retro Channel Surfing, a new System Select layout: flip through your systems like TV channels! The previous grid view is still there too.
+- RetroGrain, a new All Games layout. And of course the classic grid is still available.
+- Four skins: RESET Dark, Clean Light, Pixel/CRT and Synthwave Chrome.
+- Theme presets: Old School, Studio, Neon and Classic 2020. Mix and match your own and it reads "Custom".
+- Settings > Themes puts it all together: preset, skin, the three layouts and switches for stepped animation, boxed borders and shadows, the selection border animation, the logo halo effect and box art on Retro Channel Surfing.
+- Highlights and accents: pick the accent color for the app's menus and dialogs.
+
+**![System Select - Retro Channel Surfing](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%201-%20Retro%20Channel%20Surfing.gif?v=2)**
+
+**![Games Library - Shelf layout](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%202-%20Press%20Ys.gif?v=2)**
+
+**![All Games - RetroGrain](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%202.1%20press%20x.gif?v=2)**
+
+#### Settings
+- A brand new Settings screen that's full screen and easy to navigate!
+- Text size: Small, Medium or Large, for Settings, dialogs and the Genie.
+- A RESET Genie category: visit the Genie again or replay the reveal anytime.
+- Scraper > Folder location: choose which storage holds your RESET Collection folder.
+- The Instructions Manual rewritten for 2.0, with six new pages: Sounds, Haptics & Controls, Quick Select Menu, Themes, Screensaver, Dual Screen and the RESET Genie.
+
+#### Dialogs
+- Vast improvements made to dialogs throughout! Every dialog has been redesigned in the RESET look!
+- A new file and folder picker that remembers where you were last, lists every drive on your device, and puts "Add current folder" first.
+
+#### The RESET Genie
+- Meet the RESET Genie! A first-time setup that walks you through permissions, your look, the Instructions Manual, the database setup and adding your first system.
+- The Genie Reveal: A WILD GENIE APPEARED! Replay it anytime from Settings.
+- Lamp Appearance and Color Palette: pick your Genie's lamp, its color, and the app's accent.
+- The Genie has things to say! A new chat every time you visit.
+- Coming from 1.x? The Genie welcomes you to 2.0 and shows you around the Quick Select Menu and Themes.
+
+**![RESET Genie](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%204%20-%20the%20genie.gif)**
+
+#### Quick Select Menu
+- The options menu is now the Quick Select Menu: press Select (or double tap with two fingers) and it opens over your screen. Also can get there by pushing back from the System Select screen.
+- Time and battery display! You can see how much battery you have and the time on the Quick Select screen!
+- Drag and drop to order its items, and choose which ones show. Find this in Settings > Appearance > Menu items.
+- Systems, Games Library, Show All Games, Search, Play Random, Apps, Themes, Settings, Add System, Start Screensaver and Quit. Long press an item for its settings.
+
+**![Quick Select](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%203%20-%20Quick%20Select.gif?v=2)**
+
+#### Controls
+- Gamepad layout: Nintendo, Xbox/Steam or PlayStation, and every button hint in the app follows it. "Swap A/B and X/Y" is now "Reverse accept and cancel".
+- B, Y and X jump between the main screens: B goes back to System Select, Y to the Games Library, X to All Games for the focused system. Hold X for every game you own, A to Z!
+- L1 / R1 jump 10 systems on Retro Channel Surfing, 10 games on the Games Library screen, and 3 rows on All Games.
+- Long press a system on System Select to open its menu right there.
+
+#### Sounds & Haptics
+- Navigation sounds and haptics! A RESET Collection only sound pack made from Silverdusk's RESET Collection music stems library!
+
+#### Dual Screen (AYN Thor, RP DUO + MORE)
+- Dual screen support! The focused game or system shows its backdrop, logo and overview on the second screen.
+- Video snaps and YouTube clips can play on the bottom screen.
+- The boot video plays on the bottom screen too! How about that!
+- Settings > Dual Screen: hide the logo and overview, choose what the second screen shows (Logo and overview, Mirrored only, Screensaver, or off), the Settings gear animation, and what the second screen does while you play (dim, darken, keep, release, or the screensaver with your game's logo). DS and 3DS games can launch with bottom screen takeover privilege.
+
+**![Dual Screen - Mirror Effect](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%205%20-%20Dual%20Screen%20Mirror.gif?v=2)**
+
+**![Dual Screen - Logo and Overview on Bottom](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%206%20-%20Dual%20Screen%20top%20is%20the%20star.gif?v=2)**
+
+#### Screensaver
+- RESET has a screensaver to save your screen! The RESET logo or the Genie lamp bouncing around, changing color at every edge. It starts after inactivity, on the top screen and the second screen.
+- Wait there's more! Screensaver music: its own tracks or a playlist!
+- Start the screensaver at anytime from the Quick Select Menu.
+- Settings > Screensaver: start after, speed, background color and music, with a live preview on dual screen devices!
+
+**![The Screensaver](https://media.resetcollection.com/images/promo/reset_2.0_release/GIF%207%20-%20Screensaver.gif?v=2)**
+
+#### Music
+- System music! Every system gets its own background track, downloaded when you add it. Settings > Audio > Download music for my systems gets them for the systems you already have.
+- Two new RESET Collection 2.0 tracks, and all the bundled tracks remastered at one level.
+- Go to system menu > Set media for all games > Set all background music to bulk set music you have for your individual games in a system.
+
+RESET Collection original music by Silverdusk: https://silverdusk.bandcamp.com/
+
+#### Systems & Emulators
+- Six new systems: DOS, ScummVM, Sony PlayStation 3, Sony PlayStation 4, Microsoft Xbox and Microsoft Xbox 360, with their emulators.
+- 64 more RetroArch cores and more emulators!
+- Emulator not installed? RESET takes you to the Play Store or to the emulator's GitHub page or website.
+
+#### Favorites & Last Played
+- Press A on Favorites or Last Played to open them as All Games on every layout (Last Played newest first, and search works inside them). They get their own video snap, background music and default art.
+- Lists follow your changes at once (favorite, launch, rename, remove) and every refresh keeps your place.
+
+#### Images & Data
+- The image search redesigned in the new look.
+- A system's default images are picked for your screen's ratio (16:9 or 4:3).
+- One "RESET Collection" folder per storage, with Pictures, Music and Data inside. Your 1.x folder keeps working.
+
+### Bug Fixes
+- A ton of fixes under the hood to keep things running smooth.
+
+
 # VERSION 1.1.30 (August 9, 2024)
 ### What's New?
 
