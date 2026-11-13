@@ -1,4 +1,4 @@
-# VERSION 2.0 (RELEASE DATE)
+# VERSION 2.0 (November 12, 2026)
 ### What's New?
 
 Hey there! Javier here, developer of RESET Collection! And here are the latest updates:
